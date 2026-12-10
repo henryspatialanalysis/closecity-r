@@ -79,7 +79,12 @@ Public repo: `henryspatialanalysis/closecity-r`. The Python sibling is
   amenity-basket coverage percentages shifted when the full read landed). Any new
   example that wants "all the blocks" must go through `$records()`.
 
-## Local live doc build (this EFS host)
+## Local live doc build
+
+R was removed from the EC2 dev hosts (xl-01, openpois-01) on 2026-12-10. Run this on the
+laptop (R and pandoc in `/usr/bin`, user library `~/R/library`; substitute it for
+`~/R/rlib` below and drop the `$HOME/pandoc/bin` settings)
+or let CI build the site (`.github/workflows/pkgdown.yaml`).
 
 ```bash
 export R_LIBS_USER=~/R/rlib PATH="$HOME/pandoc/bin:$PATH" RSTUDIO_PANDOC="$HOME/pandoc/bin"
